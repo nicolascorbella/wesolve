@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WeSolve — Servicios domésticos | Investor One‑Page</title>
+  <style>
+    /* Reset + base */
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#305EF2;--muted:#9aa4bf;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071028 0%, #081123 50%, #06111a 100%)}
+    a{color:inherit}
+    .container{max-width:1100px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo svg{width:56px;height:56px}
+    h1{margin:0;font-size:22px}
+    p.lead{color:var(--muted);margin:6px 0 0;font-size:14px}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:22px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(3,6,12,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .hero-left h2{font-size:28px;margin:6px 0}
+    .kpi-row{display:flex;gap:10px;margin-top:16px}
+    .kpi{flex:1;padding:12px;border-radius:10px;background:var(--glass);text-align:center}
+    .kpi b{display:block;font-size:18px}
+
+    /* features */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .feature{padding:14px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    .feature h4{margin:0 0 6px}
+    .feature p{margin:0;color:var(--muted);font-size:13px}
+
+    /* market & model */
+    .two-col{display:grid;grid-template-columns:1fr 380px;gap:18px;margin-top:20px}
+    .list{margin:12px 0;padding-left:18px;color:var(--muted)}
+
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:10px;text-align:left;border-bottom:1px dashed rgba(255,255,255,0.03);font-size:14px}
+    th{color:var(--muted)}
+
+    /* budget */
+    .budget-break{display:flex;gap:12px;flex-direction:column}
+    .budget-item{display:flex;justify-content:space-between;padding:10px;border-radius:8px;background:rgba(255,255,255,0.02)}
+    .total{font-weight:700;font-size:18px}
+
+    /* examples */
+    .examples{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .example{padding:12px;border-radius:10px;background:linear-gradient(135deg, rgba(48,94,242,0.08), rgba(255,255,255,0.02))}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media(max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+      .features{grid-template-columns:1fr}
+      .examples{grid-template-columns:1fr}
+    }
+
+    /* CTA */
+    .cta{display:flex;gap:10px;margin-top:14px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+    /* small badges */
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:12px;color:var(--muted)}
+
+    /* currency toggle */
+    .currency-toggle{display:flex;gap:6px;align-items:center}
+    .currency-toggle button{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:6px 8px;border-radius:8px;color:var(--muted);cursor:pointer}
+    .currency-toggle button.active{border-color:var(--accent);color:var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- simple svg logo -->
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2fb3ff"/><stop offset="1" stop-color="#305EF2"/></linearGradient></defs>
+          <rect width="100" height="100" rx="18" fill="#081428"/>
+          <g transform="translate(18,18)">
+            <path d="M8 44 L24 20 L40 44 Z" fill="url(#g)" />
+            <rect x="4" y="44" width="32" height="10" rx="3" fill="#0b1220" stroke="url(#g)" stroke-width="2" />
+          </g>
+        </svg>
+        <div>
+          <h1>WeSolve</h1>
+          <p class="lead">Prestadores verificados • Precios claros • Soluciones garantizadas</p>
+        </div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
+        <span class="badge">MVP • 2025</span>
+        <span class="badge">Argentina</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left card">
+        <h2>El mercado de servicios domésticos necesita orden y confianza</h2>
+        <p style="color:var(--muted)">En minutos conecta al usuario con prestadores calificados, precios claros, reseñas verificadas y trazabilidad completa. Menos estrés, más control.</p>
+
+        <div class="kpi-row">
+          <div class="kpi">
+            <b>36.8%</b>
+            <span class="muted">Usaría la app sin dudar</span>
+          </div>
+          <div class="kpi">
+            <b>52.6%</b>
+            <span class="muted">La usaría si funciona aceptablemente</span>
+          </div>
+          <div class="kpi">
+            <b>94%</b>
+            <span class="muted">Pagaría más por rapidez/garantía</span>
+          </div>
+        </div>
+
+        <div class="features" style="margin-top:18px">
+          <div class="feature">
+            <h4>Verificación rigurosa</h4>
+            <p>Filtrado, capacitación y documentación para que cada prestador sea confiable desde el primer servicio.</p>
+          </div>
+          <div class="feature">
+            <h4>Precios claros</h4>
+            <p>Compará presupuestos reales y elegí ofertas con trazabilidad total.</p>
+          </div>
+          <div class="feature">
+            <h4>Garantía</h4>
+            <p>Soluciones respaldadas por reglas y reputación; el sistema gana sólo si el servicio se realiza.</p>
+          </div>
+        </div>
+
+        <div class="cta">
+          <button class="btn" onclick="window.scrollTo({top:1200,behavior:'smooth'})">Ver presupuesto y modelo</button>
+          <button class="btn ghost" onclick="window.print()">Imprimir / Guardar PDF</button>
+        </div>
+      </div>
+
+      <aside class="card" style="display:flex;flex-direction:column;gap:12px">
+        <img src="https://images.unsplash.com/photo-1581091870622-3f0fdfa7a7ef?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=4b1c9d4c6e5f1f223a0b2b5b2f9b6f9a" alt="servicios domesticos" style="width:100%;height:220px;object-fit:cover;border-radius:10px;"/>
+        <div>
+          <h3 style="margin:0">Propuesta de valor resumida</h3>
+          <p style="margin:6px 0;color:var(--muted)">WeSolve reduce el tiempo de búsqueda, mejora la calidad de los servicios domésticos y transforma cada intervención en un ticket digital trazable y monetizable.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <h3>Problema</h3>
+        <p style="color:var(--muted)">Cada tarea pendiente genera estrés: encontrar prestadores confiables es lento, la información sobre precio y calidad es opaca, y la dependencia de recomendaciones personales mantiene el mercado en la informalidad.</p>
+
+        <h3 style="margin-top:12px">Solución</h3>
+        <ul class="list">
+          <li>Conectar usuarios con prestadores verificados en minutos.</li>
+          <li>Comparar presupuestos reales y elegir con reseñas verificadas.</li>
+          <li>Rastreo completo y garantía por cumplimiento.</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Mercado objetivo</h3>
+        <p style="color:var(--muted)">Hogares argentinos, recurrente y con alta insatisfacción. Top servicios: plomería, electricidad y gas. Mercado listo para digitalización y monetización.</p>
+      </div>
+
+      <aside class="card">
+        <h3>Modelo de negocio</h3>
+        <p style="color:var(--muted)">Comisión del <b>10%</b> por cada trabajo efectivamente realizado. Ingresos proporcionales al uso y oportunidades futuras (premium, seguros, financiamiento).</p>
+
+        <h4 style="margin-top:12px">Validación rápida</h4>
+        <p style="color:var(--muted)">Casi el 90% de los encuestados usaría la app si cumple lo prometido. Más del 94% pagaría un poco más por rapidez y garantía.</p>
+
+        <h4 style="margin-top:12px">Ejemplos rápidos</h4>
+        <div style="font-size:13px;color:var(--muted)">
+          <div style="margin-bottom:8px"><b>Usuario:</b> Martina, 34, trabaja full-time. Necesita plomería urgente. En 12 minutos recibe 3 presupuestos; elige uno con garantía y calificación 4.9.</div>
+          <div><b>Prestador:</b> Taller Luz, gasista certificado. Obtiene trabajo bien pagado, reputación y pago trazable; +10% de comisión para WeSolve.</div>
+        </div>
+      </aside>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Presupuesto estimado para MVP (precio inventado y realista)</h3>
+      <p style="color:var(--muted)">Estimación para una versión mínima viable: app móvil híbrida (React Native / Expo), backend (Node.js + Postgres), panel web administrativo, verificación y marketing inicial.</p>
+
+      <div style="margin-top:12px" class="budget-break">
+        <div class="budget-item"><div>Desarrollo móvil (React Native) — 3 meses</div><div class="price" data-usd="12000">USD 12.000</div></div>
+        <div class="budget-item"><div>Backend + APIs + DB — 3 meses</div><div class="price" data-usd="9000">USD 9.000</div></div>
+        <div class="budget-item"><div>Panel admin + dashboard analytics</div><div class="price" data-usd="4000">USD 4.000</div></div>
+        <div class="budget-item"><div>Filtrado y capacitación inicial de prestadores (onboarding) — 2 meses</div><div class="price" data-usd="3000">USD 3.000</div></div>
+        <div class="budget-item"><div>Marketing inicial (ads, contenido, validations)</div><div class="price" data-usd="5000">USD 5.000</div></div>
+        <div class="budget-item"><div>Operaciones y legal (contratos, seguros, soporte)</div><div class="price" data-usd="2500">USD 2.500</div></div>
+        <div class="budget-item"><div>Contingencia (10%)</div><div class="price" data-usd="3350">USD 3.350</div></div>
+        <div class="budget-item total"><div>Total estimado MVP</div><div id="mvpTotal">USD 41.850</div></div>
+      </div>
+
+      <p style="color:var(--muted);margin-top:8px;font-size:13px">Notas: cifras referenciales. En Argentina podés reducir costos con talento local y freelancers (hasta -30% respecto a mercado US/EU). La cifra asume desarrollo desde cero, QA y despliegue inicial.</p>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Tarifas de desarrolladores </h3>
+      <table>
+        <thead><tr><th>Rol</th><th>Tarifa estimada / hora (USD)</th><th>Horas estimadas</th><th>Subtotal (USD)</th></tr></thead>
+        <tbody>
+          <tr><td>Fullstack Senior</td><td>45</td><td>320</td><td>USD 14.400</td></tr>
+          <tr><td>Mobile (React Native) Mid</td><td>35</td><td>320</td><td>USD 11.200</td></tr>
+          <tr><td>Backend Engineer</td><td>40</td><td>240</td><td>USD 9.600</td></tr>
+          <tr><td>QA / Tester</td><td>25</td><td>120</td><td>USD 3.000</td></tr>
+          <tr><td>Diseño UI/UX</td><td>30</td><td>120</td><td>USD 3.600</td></tr>
+          <tr><td>DevOps / Infra</td><td>40</td><td>80</td><td>USD 3.200</td></tr>
+          <tr style="font-weight:700"><td colspan="3">Total equipo </td><td>USD 2.500</td></tr>
+        </tbody>
+      </table>
+      <p style="color:var(--muted);font-size:13px;margin-top:8px">Este cuadro desglosa tarifas y horas para una primera etapa de desarrollo. Contratar talento local/nearshore puede reducir el costo total. Alternativa: fase 0 de 6–8 semanas con un equipo reducido (~USD 15k) para validar hipótesis y probar adquisición.</p>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Ejemplos de usuario (casos de uso)</h3>
+      <div class="examples">
+        <div class="example">
+          <b>Martina — urgencia plomería</b>
+          <p style="margin:8px 0;color:var(--muted)">Publica tarea, recibe 3 presupuestos con tiempos y garantía. Selecciona uno y paga en la app. WeSolve retiene 10% como comisión y habilita la garantía por 7 días.</p>
+        </div>
+        <div class="example">
+          <b>Lucas — instalación de gas</b>
+          <p style="margin:8px 0;color:var(--muted)">Busca solo prestadores certificados. Filtra por licencia y reseñas, agenda el turno y recibe factura electrónica. Prestador mejora calificación y recibe pago trazable.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Roadmap rápido (primeros 12 meses)</h3>
+      <ul class="list">
+        <li>0–2 meses: Diseño, especificaciones, equipo reducido — validar onboarding de prestadores.</li>
+        <li>2–6 meses: Desarrollo MVP, primeras 2 ciudades piloto, marketing local.</li>
+        <li>6–12 meses: Escala, alianzas (proveedores de seguros/financiamiento), suscripciones pro.</li>
+      </ul>
+
+      <h4 style="margin-top:12px">¿Qué necesitamos hoy?</h4>
+      <ul class="list">
+        <li>USD 10.000 para lanzar MVP y operaciones en 2 ciudades durante 6 meses.</li>
+        <li>Equipo operativo para validación de prestadores y marketing local.</li>
+        <li>Asesoría legal y contratos estándar para cobertura de garantías.</li>
+      </ul>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Contacto</h3>
+      <p style="color:var(--muted)">Presentación y demo disponible bajo NDA. Contacto: <a href="mailto:nicolascorbellaortiz@gmail.com">nicolascorbellaortiz@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>WeSolve — Organizando el mercado de servicios domésticos. Pitch deck y estimaciones visuales — cifras referenciales.</p>
+    </footer>
+  </div>
+
+  <script>
+    // pequeña lógica para sumar totales
+    (function(){
+      const prices = Array.from(document.querySelectorAll('.price'))
+      const usdValues = prices.map(p => Number(p.dataset.usd || p.textContent.replace(/[^0-9\.]/g,'')) )
+      const total = usdValues.reduce((a,b)=>a+b,0)
+      document.getElementById('mvpTotal').textContent = 'USD ' + total.toLocaleString(undefined,{maximumFractionDigits:0})
+
+      // currency toggle (simple conversion with default rate)
+      const rate = 360 // ARS per USD approximate for display — ajustable
+      window.toggleCurrency = function(cur){
+        if(cur==='ars'){
+          document.querySelectorAll('.price').forEach(p=>{const v=Number(p.dataset.usd); p.textContent = 'ARS ' + Math.round(v*rate).toLocaleString()})
+          document.getElementById('mvpTotal').textContent = 'ARS ' + Math.round(total*rate).toLocaleString()
+        } else {
+          document.querySelectorAll('.price').forEach(p=>{p.textContent = 'USD ' + Number(p.dataset.usd).toLocaleString()})
+          document.getElementById('mvpTotal').textContent = 'USD ' + total.toLocaleString()
+        }
+      }
+    })()
+  </script>
+</body>
+</html>
